@@ -1,0 +1,25 @@
+class Animal {
+  String name;
+
+  Animal(this.name);
+
+  void makeSound() {
+    print("$name이(가) 소리를 냅니다.")
+  }
+}
+
+class Cat extends Animal {
+  Cat(String name) : super(name);
+
+  void makeSound() {
+    print("$name: 냐옹!");
+  }
+}
+
+class Dog extends Animal {
+  Dag(String name) : super(name);
+
+  void makeSound() {
+    print("$name: 멍멍!");
+  }
+}
